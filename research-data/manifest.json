@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:15:14Z",
+ "generated_at": "2026-12-07T06:15:12Z",
  "flights": [
   {
    "file": "flights_2026-05.csv",
@@ -53,8 +53,8 @@
   {
    "file": "flights_2026-12.csv",
    "month": "2026-12",
-   "rows": 1437,
-   "bytes": 365709,
+   "rows": 1747,
+   "bytes": 447505,
    "in_progress": true
   }
  ],
@@ -173,11 +173,11 @@
     "start": "2026-12-01",
     "end": "2026-12-10",
     "first_day": "2026-12-01",
-    "last_day": "2026-12-06",
-    "days": 6,
-    "rows": 441634,
-    "bytes": 2105793,
-    "csv_bytes": 12807413,
+    "last_day": "2026-12-07",
+    "days": 7,
+    "rows": 525467,
+    "bytes": 2505961,
+    "csv_bytes": 15238572,
     "in_progress": true
    }
   ],
@@ -295,11 +295,11 @@
     "start": "2026-12-01",
     "end": "2026-12-10",
     "first_day": "2026-12-01",
-    "last_day": "2026-12-06",
-    "days": 6,
-    "rows": 447380,
-    "bytes": 2270804,
-    "csv_bytes": 12980631,
+    "last_day": "2026-12-07",
+    "days": 7,
+    "rows": 532344,
+    "bytes": 2701890,
+    "csv_bytes": 15446041,
     "in_progress": true
    }
   ]
@@ -307,19 +307,19 @@
  "daily": [
   {
    "file": "lden_daily.csv",
-   "rows": 92,
-   "bytes": 11943,
+   "rows": 93,
+   "bytes": 12070,
    "in_progress": true,
    "first_day": "2026-09-05",
-   "last_day": "2026-12-05"
+   "last_day": "2026-12-06"
   },
   {
    "file": "noise_weather_3h.csv",
-   "rows": 712,
-   "bytes": 53134,
+   "rows": 720,
+   "bytes": 53730,
    "in_progress": true,
    "first_day": "2026-09-08",
-   "last_day": "2026-12-05"
+   "last_day": "2026-12-06"
   }
  ],
  "tracks": [
@@ -406,12 +406,12 @@
    "start": "2026-12-01",
    "end": "2026-12-10",
    "first_day": "2026-12-01",
-   "last_day": "2026-12-06",
-   "days": 6,
-   "passes": 1428,
-   "rows": 18637,
-   "bytes": 250967,
-   "csv_bytes": 1835415,
+   "last_day": "2026-12-07",
+   "days": 7,
+   "passes": 1738,
+   "rows": 23665,
+   "bytes": 317547,
+   "csv_bytes": 2330772,
    "in_progress": true
   }
  ],
@@ -484,9 +484,9 @@
     "file": "weather_hourly_2026-12.csv",
     "month": "2026-12",
     "first_day": "2026-12-01",
-    "last_day": "2026-12-06",
-    "rows": 127,
-    "bytes": 8870,
+    "last_day": "2026-12-07",
+    "rows": 151,
+    "bytes": 10517,
     "in_progress": true
    }
   ],
@@ -513,9 +513,9 @@
     "file": "weather_5min_2026-12.csv",
     "month": "2026-12",
     "first_day": "2026-12-01",
-    "last_day": "2026-12-06",
-    "rows": 1506,
-    "bytes": 120140,
+    "last_day": "2026-12-07",
+    "rows": 1793,
+    "bytes": 142933,
     "in_progress": true
    }
   ]
@@ -545,11 +545,11 @@
    "file": "pm_2026-12.zip",
    "month": "2026-12",
    "first_day": "2026-12-01",
-   "last_day": "2026-12-06",
-   "rows": 7578,
-   "bytes": 154779,
+   "last_day": "2026-12-07",
+   "rows": 9018,
+   "bytes": 182283,
    "in_progress": true,
-   "csv_bytes": 645011
+   "csv_bytes": 762182
   }
  ],
  "station": {
