@@ -1009,5 +1009,119 @@
       "pt": "Até Dezembro de 2018 a empresa chamava-se Travel Service; adoptou então o nome Smartwings, a sua marca de baixo custo lançada em 2004.",
       "fr": "Jusqu’en décembre 2018, la compagnie s’appelait Travel Service ; elle a alors pris le nom de Smartwings, sa marque low cost lancée en 2004."
     }
+  },
+  {
+    "airline": "Flight Calibration Services Europe Limited",
+    "description": {
+      "en": "Irish branch of the British company Flight Calibration Services, which checks the radio aids that guide aircraft, such as the instrument landing system (ILS). Its Diamond DA62, registered EI-TCN, flies repeated passes to measure the accuracy of the signals.",
+      "pt": "Filial irlandesa da empresa britânica Flight Calibration Services, que verifica as ajudas rádio que guiam os aviões, como o sistema de aterragem por instrumentos (ILS). O seu Diamond DA62, com a matrícula EI-TCN, faz passagens repetidas para medir a precisão dos sinais.",
+      "fr": "Filiale irlandaise de la société britannique Flight Calibration Services, qui contrôle les aides radio guidant les avions, comme le système d’atterrissage aux instruments (ILS). Son Diamond DA62, immatriculé EI-TCN, enchaîne les passages pour mesurer la précision des signaux."
+    },
+    "founded_year": 2020,
+    "headquarters": {
+      "en": "Dublin, Ireland",
+      "pt": "Dublin, Irlanda",
+      "fr": "Dublin, Irlande"
+    },
+    "fun_fact": {
+      "en": "Its aircraft uses the callsigns VOR 7 and VOR 9, a nod to the VOR radio beacons used in air navigation.",
+      "pt": "O seu avião usa os indicativos VOR 7 e VOR 9, como os radiofaróis VOR usados na navegação aérea.",
+      "fr": "Son avion utilise les indicatifs VOR 7 et VOR 9, comme les radiobalises VOR de la navigation aérienne."
+    }
+  },
+  {
+    "airline": "Arkia",
+    "description": {
+      "en": "Arkia is Israel's second-largest airline, after El Al. Founded as Israel Inland Airlines to link Tel Aviv with Eilat, it now also flies to Europe with Airbus A320 and A321 aircraft.",
+      "pt": "A Arkia é a segunda maior companhia aérea de Israel, depois da El Al. Fundada com o nome Israel Inland Airlines para ligar Telavive a Eilat, voa hoje também para a Europa com Airbus A320 e A321.",
+      "fr": "Arkia est la deuxième compagnie aérienne d’Israël, derrière El Al. Fondée sous le nom d’Israel Inland Airlines pour relier Tel-Aviv à Eilat, elle vole aujourd’hui aussi vers l’Europe avec des Airbus A320 et A321."
+    },
+    "founded_year": 1949,
+    "headquarters": {
+      "en": "Tel Aviv, Israel",
+      "pt": "Telavive, Israel",
+      "fr": "Tel-Aviv, Israël"
+    },
+    "fun_fact": {
+      "en": "In November 2018, Arkia received the world's first Airbus A321LR. That very aircraft, 4X-AGH, flies over the station.",
+      "pt": "Em Novembro de 2018, a Arkia recebeu o primeiro Airbus A321LR do mundo. Esse mesmo avião, o 4X-AGH, passa por cima da estação.",
+      "fr": "En novembre 2018, Arkia a reçu le tout premier Airbus A321LR au monde. Cet avion précis, le 4X-AGH, passe au-dessus de la station."
+    }
+  },
+  {
+    "airline": "Air Hamburg",
+    "description": {
+      "en": "German private jet operator, long one of the largest charter companies in Europe. It was bought by Vista, the parent group of VistaJet, in 2022, and has since taken the VistaJet name. The station sees its Falcons, Legacy 650s and Citations.",
+      "pt": "Operador alemão de jactos privados, durante muito tempo uma das maiores empresas de voos fretados da Europa. Foi comprado em 2022 pela Vista, o grupo da VistaJet, e adoptou entretanto o nome VistaJet. A estação vê passar os seus Falcon, Legacy 650 e Citation.",
+      "fr": "Opérateur allemand de jets privés, longtemps l’une des plus grandes sociétés d’affrètement d’Europe. Racheté en 2022 par Vista, le groupe de VistaJet, il a depuis pris le nom de VistaJet. La station voit passer ses Falcon, Legacy 650 et Citation."
+    },
+    "founded_year": 2006,
+    "headquarters": {
+      "en": "Hamburg, Germany",
+      "pt": "Hamburgo, Alemanha",
+      "fr": "Hambourg, Allemagne"
+    },
+    "fun_fact": {
+      "en": "It grew out of a flying school, and first flew small propeller aircraft to German islands such as Sylt and Heligoland.",
+      "pt": "Nasceu de uma escola de pilotagem e começou por voar com pequenos aviões para ilhas alemãs como Sylt e Heligoland.",
+      "fr": "Elle est née d’une école de pilotage et a commencé par relier en petits avions des îles allemandes comme Sylt et Heligoland."
+    }
+  },
+  {
+    "airline": "Mercadona",
+    "description": {
+      "en": "Mercadona is Spain's largest supermarket chain, also present in Portugal, and not an airline. It owns private jets: the station sees its Bombardier Global 5000 (EC-ODU) and Global 6000 (EC-MSC).",
+      "pt": "A Mercadona é a maior cadeia de supermercados de Espanha, também presente em Portugal, e não uma companhia aérea. Tem jactos privados: a estação vê passar o seu Bombardier Global 5000 (EC-ODU) e o seu Global 6000 (EC-MSC).",
+      "fr": "Mercadona est la première chaîne de supermarchés d’Espagne, présente aussi au Portugal, et non une compagnie aérienne. Elle possède des jets privés : la station voit passer son Bombardier Global 5000 (EC-ODU) et son Global 6000 (EC-MSC)."
+    },
+    "founded_year": 1977,
+    "headquarters": {
+      "en": "Tavernes Blanques, Spain",
+      "pt": "Tavernes Blanques, Espanha",
+      "fr": "Tavernes Blanques, Espagne"
+    },
+    "fun_fact": {
+      "en": "The company began as a butcher's shop near Valencia.",
+      "pt": "A empresa começou por ser um talho perto de Valência.",
+      "fr": "L’entreprise a commencé comme une boucherie, près de Valence."
+    }
+  },
+  {
+    "airline": "Neos",
+    "description": {
+      "en": "Italian leisure airline owned by the tour operator Alpitour, with its main base at Milan Malpensa. It flies holidaymakers on Boeing 737s, and further afield on Boeing 787-9 Dreamliners.",
+      "pt": "Companhia italiana de lazer, propriedade do operador turístico Alpitour, com base principal em Milão-Malpensa. Transporta turistas em Boeing 737 e, para destinos mais distantes, em Boeing 787-9 Dreamliner.",
+      "fr": "Compagnie italienne de loisirs, propriété du voyagiste Alpitour, avec sa base principale à Milan-Malpensa. Elle transporte des vacanciers en Boeing 737 et, pour les destinations plus lointaines, en Boeing 787-9 Dreamliner."
+    },
+    "founded_year": 2001,
+    "headquarters": {
+      "en": "Somma Lombardo, Italy",
+      "pt": "Somma Lombardo, Itália",
+      "fr": "Somma Lombardo, Italie"
+    },
+    "fun_fact": {
+      "en": "In December 2017, Neos became the first Italian airline to fly the Boeing 787.",
+      "pt": "Em Dezembro de 2017, a Neos tornou-se a primeira companhia italiana a voar com o Boeing 787.",
+      "fr": "En décembre 2017, Neos est devenue la première compagnie italienne à exploiter le Boeing 787."
+    }
+  },
+  {
+    "airline": "OJets",
+    "description": {
+      "en": "Private jet company launched in Singapore in 2018, offering charter flights and aircraft management. Its aircraft fly under the Maltese certificate of its partner Elit'Avia, which is why the Global 6000 seen by the station carries a Maltese registration, 9H-OJS.",
+      "pt": "Empresa de jactos privados lançada em Singapura em 2018, dedicada aos voos fretados e à gestão de aeronaves. Os seus aviões voam com o certificado maltês da parceira Elit'Avia, e por isso o Global 6000 visto pela estação tem matrícula maltesa, 9H-OJS.",
+      "fr": "Société de jets privés lancée à Singapour en 2018, spécialisée dans l’affrètement et la gestion d’avions. Ses avions volent sous le certificat maltais de son partenaire Elit’Avia, d’où l’immatriculation maltaise du Global 6000 vu par la station, 9H-OJS."
+    },
+    "founded_year": 2018,
+    "headquarters": {
+      "en": "Singapore",
+      "pt": "Singapura",
+      "fr": "Singapour"
+    },
+    "fun_fact": {
+      "en": "The registration 9H-OJS echoes the company's name: OJS, as in OJets.",
+      "pt": "A matrícula 9H-OJS lembra o nome da empresa: OJS, como OJets.",
+      "fr": "L’immatriculation 9H-OJS rappelle le nom de la société : OJS, comme OJets."
+    }
   }
 ]

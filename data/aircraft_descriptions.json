@@ -448,24 +448,6 @@
     "passenger_capacity": 0
   },
   {
-    "aircraft_type": "GL5T",
-    "description": {
-      "en": "GL5T is the ICAO code for the Bombardier Global 5000, a large intercontinental business jet. Its spacious cabin and range allow long nonstop flights.",
-      "pt": "GL5T é o código OACI do Bombardier Global 5000, um grande jacto executivo intercontinental. A sua cabine espaçosa e a sua autonomia permitem ligações longas sem escalas.",
-      "fr": "GL5T est le code OACI du Bombardier Global 5000, un grand jet d’affaires intercontinental. Sa cabine spacieuse et son autonomie permettent de longues liaisons sans escale."
-    },
-    "manufacturer": "Bombardier Aerospace",
-    "first_flight_year": 2003,
-    "entry_into_service_year": 2005,
-    "fun_fact": {
-      "en": "Depending on the version, it can fly about 9,600 km nonstop.",
-      "pt": "Consoante a versão, pode percorrer cerca de 9.600 km sem escalas.",
-      "fr": "Selon la version, il peut parcourir environ 9 600 km sans escale."
-    },
-    "length_m": 29.5,
-    "passenger_capacity": 17
-  },
-  {
     "aircraft_type": "767 34PER",
     "description": {
       "en": "This code designates a Boeing 767-300ER with customer code 4P. It's a long-haul widebody twinjet, valued for its versatility on routes where a larger aircraft would be excessive.",
@@ -959,6 +941,59 @@
       "fr": "Il a reçu le Collier Trophy 2003, l’un des grands prix de l’aviation américaine. Plus de 600 exemplaires ont été construits jusqu’en 2021, et l’armée américaine l’utilise sous le nom de C-37B."
     },
     "length_m": 29.4,
+    "passenger_capacity": 19
+  },
+  {
+    "aircraft_type": "Embraer E195-E2",
+    "description": {
+      "en": "The E195-E2 is the largest member of Embraer's second-generation E-Jet family. New wings and new Pratt & Whitney geared turbofan engines set it apart from the first E195, and the cabin still has no middle seat. Over the station it mostly flies for Luxair.",
+      "pt": "O E195-E2 é o maior membro da segunda geração de E-Jets da Embraer. As novas asas e os novos motores Pratt & Whitney com redutor distinguem-no do primeiro E195, e a cabine continua sem lugar central. Sobre a estação, voa sobretudo ao serviço da Luxair.",
+      "fr": "L’E195-E2 est le plus grand membre de la deuxième génération d’E-Jets d’Embraer. De nouvelles ailes et de nouveaux moteurs Pratt & Whitney à réducteur le distinguent du premier E195, et la cabine reste sans siège central. Au-dessus de la station, il vole surtout pour Luxair."
+    },
+    "manufacturer": "Embraer",
+    "first_flight_year": 2017,
+    "entry_into_service_year": 2019,
+    "fun_fact": {
+      "en": "Luxair's first E195-E2 landed in Luxembourg on 29 November 2025, after a ferry flight from the Embraer factory in Brazil.",
+      "pt": "O primeiro E195-E2 da Luxair aterrou no Luxemburgo a 29 de Novembro de 2025, vindo da fábrica da Embraer no Brasil.",
+      "fr": "Le premier E195-E2 de Luxair s’est posé à Luxembourg le 29 novembre 2025, en provenance de l’usine Embraer au Brésil."
+    },
+    "length_m": 41.51,
+    "passenger_capacity": 146
+  },
+  {
+    "aircraft_type": "Falcon 7X",
+    "description": {
+      "en": "The Falcon 7X is a long-range business jet built by the French manufacturer Dassault Aviation. It is easy to recognise by its three engines, one of them at the base of the tail, and can fly about 11,000 km non-stop.",
+      "pt": "O Falcon 7X é um jacto executivo de longo alcance construído pela francesa Dassault Aviation. Reconhece-se facilmente pelos seus três motores, um deles na base da deriva, e pode voar cerca de 11 000 km sem escalas.",
+      "fr": "Le Falcon 7X est un jet d’affaires long-courrier construit par le français Dassault Aviation. On le reconnaît facilement à ses trois moteurs, dont un à la base de la dérive, et il peut parcourir environ 11 000 km sans escale."
+    },
+    "manufacturer": "Dassault Aviation",
+    "first_flight_year": 2005,
+    "entry_into_service_year": 2007,
+    "fun_fact": {
+      "en": "It was the first business jet with full fly-by-wire controls: the pilot's inputs reach the control surfaces as electrical signals.",
+      "pt": "Foi o primeiro jacto executivo com comandos de voo totalmente eléctricos: as ordens do piloto chegam às superfícies de controlo sob a forma de sinais eléctricos.",
+      "fr": "C’est le premier jet d’affaires à commandes de vol entièrement électriques : les ordres du pilote arrivent aux gouvernes sous forme de signaux électriques."
+    },
+    "length_m": 23.38,
+    "passenger_capacity": 16
+  },
+  {
+    "aircraft_type": "GIV SP",
+    "description": {
+      "en": "The Gulfstream GIV-SP is an improved version of the Gulfstream IV, a large long-range business jet with two Rolls-Royce Tay engines. SP stands for Special Performance: it can carry more payload and land heavier than the original GIV.",
+      "pt": "O Gulfstream GIV-SP é uma versão melhorada do Gulfstream IV, um grande jacto executivo de longo alcance com dois motores Rolls-Royce Tay. SP significa Special Performance: pode transportar mais carga e aterrar com mais peso do que o GIV original.",
+      "fr": "Le Gulfstream GIV-SP est une version améliorée du Gulfstream IV, un grand jet d’affaires long-courrier à deux moteurs Rolls-Royce Tay. SP signifie Special Performance : il peut emporter plus de charge et se poser plus lourd que le GIV d’origine."
+    },
+    "manufacturer": "Gulfstream Aerospace",
+    "entry_into_service_year": 1992,
+    "fun_fact": {
+      "en": "The American agency NOAA flies a modified GIV-SP around hurricanes, at about 45,000 ft, to drop weather probes and improve forecasts.",
+      "pt": "A agência americana NOAA utiliza um GIV-SP modificado para voar em redor dos furacões, a cerca de 45 000 pés, e largar sondas meteorológicas que melhoram as previsões.",
+      "fr": "L’agence américaine NOAA utilise un GIV-SP modifié pour voler autour des ouragans, à environ 45 000 pieds, et larguer des sondes météo qui améliorent les prévisions."
+    },
+    "length_m": 26.92,
     "passenger_capacity": 19
   }
 ]
