@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:15:12Z",
+ "generated_at": "2026-12-22T11:26:26Z",
  "flights": [
   {
    "file": "flights_2026-05.csv",
@@ -40,21 +40,21 @@
    "file": "flights_2026-10.csv",
    "month": "2026-10",
    "rows": 10024,
-   "bytes": 2418366,
+   "bytes": 2418333,
    "in_progress": false
   },
   {
    "file": "flights_2026-11.csv",
    "month": "2026-11",
    "rows": 8915,
-   "bytes": 2380467,
+   "bytes": 2380239,
    "in_progress": false
   },
   {
    "file": "flights_2026-12.csv",
    "month": "2026-12",
-   "rows": 6254,
-   "bytes": 1626608,
+   "rows": 6339,
+   "bytes": 1649267,
    "in_progress": true
   }
  ],
@@ -199,9 +199,9 @@
     "first_day": "2026-12-21",
     "last_day": "2026-12-22",
     "days": 2,
-    "rows": 105883,
-    "bytes": 504875,
-    "csv_bytes": 3070630,
+    "rows": 123909,
+    "bytes": 591738,
+    "csv_bytes": 3593385,
     "in_progress": true
    }
   ],
@@ -345,9 +345,9 @@
     "first_day": "2026-12-21",
     "last_day": "2026-12-22",
     "days": 2,
-    "rows": 107462,
-    "bytes": 545325,
-    "csv_bytes": 3117749,
+    "rows": 125827,
+    "bytes": 638562,
+    "csv_bytes": 3650682,
     "in_progress": true
    }
   ]
@@ -482,10 +482,10 @@
    "first_day": "2026-12-21",
    "last_day": "2026-12-22",
    "days": 2,
-   "passes": 331,
-   "rows": 4357,
-   "bytes": 66387,
-   "csv_bytes": 433414,
+   "passes": 416,
+   "rows": 5141,
+   "bytes": 78035,
+   "csv_bytes": 510527,
    "in_progress": true
   }
  ],
@@ -588,8 +588,8 @@
     "month": "2026-12",
     "first_day": "2026-12-01",
     "last_day": "2026-12-22",
-    "rows": 6090,
-    "bytes": 487719,
+    "rows": 6153,
+    "bytes": 492907,
     "in_progress": true
    }
   ]
@@ -620,10 +620,10 @@
    "month": "2026-12",
    "first_day": "2026-12-01",
    "last_day": "2026-12-22",
-   "rows": 30619,
-   "bytes": 599820,
+   "rows": 30930,
+   "bytes": 604955,
    "in_progress": true,
-   "csv_bytes": 2548843
+   "csv_bytes": 2573144
   }
  ],
  "station": {
