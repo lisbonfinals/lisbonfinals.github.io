@@ -347,10 +347,10 @@ const T = {
     cmp_stat_avg_vib:'Average vibration',
     cmp_stat_max_vib:'Peak vibration',
     cmp_phase_landing:'Landing',
-    cmp_stat_landing_altitude:'Average landing altitude',
+    cmp_stat_landing_altitude:'Average landing height',
     cmp_stat_landing_speed:'Average landing speed',
     cmp_phase_takeoff:'Takeoff',
-    cmp_stat_takeoff_altitude:'Average takeoff altitude',
+    cmp_stat_takeoff_altitude:'Average takeoff height',
     cmp_stat_takeoff_speed:'Average takeoff speed',
     cmp_phase_detail:'Landing / takeoff detail',
     cmp_more_info:'More info',
@@ -411,10 +411,10 @@ const T = {
     cmp_stat_avg_vib:'Vibração média',
     cmp_stat_max_vib:'Pico de vibração',
     cmp_phase_landing:'Aterragem',
-    cmp_stat_landing_altitude:'Altitude média de aterragem',
+    cmp_stat_landing_altitude:'Altura média na aterragem',
     cmp_stat_landing_speed:'Velocidade média de aterragem',
     cmp_phase_takeoff:'Descolagem',
-    cmp_stat_takeoff_altitude:'Altitude média de descolagem',
+    cmp_stat_takeoff_altitude:'Altura média na descolagem',
     cmp_stat_takeoff_speed:'Velocidade média de descolagem',
     cmp_phase_detail:'Detalhe de aterragem / descolagem',
     cmp_more_info:'Mais informação',
@@ -475,10 +475,10 @@ const T = {
     cmp_stat_avg_vib:'Vibration moyenne',
     cmp_stat_max_vib:'Pic de vibration',
     cmp_phase_landing:'Atterrissage',
-    cmp_stat_landing_altitude:'Altitude moyenne à l\'atterrissage',
+    cmp_stat_landing_altitude:'Hauteur moyenne à l\'atterrissage',
     cmp_stat_landing_speed:'Vitesse moyenne à l\'atterrissage',
     cmp_phase_takeoff:'Décollage',
-    cmp_stat_takeoff_altitude:'Altitude moyenne au décollage',
+    cmp_stat_takeoff_altitude:'Hauteur moyenne au décollage',
     cmp_stat_takeoff_speed:'Vitesse moyenne au décollage',
     cmp_phase_detail:'Détail atterrissage / décollage',
     cmp_more_info:'Plus d\'infos',
@@ -565,9 +565,9 @@ function buildAggregates(mode){
       sumN += s.n;
       sumDbWeighted += (s.avg_db || 0) * s.n;
       sumVibWeighted += (s.avg_vib || 0) * s.n;
-      if (s.avg_altitude_landing != null) { sumAltLandWeighted += s.avg_altitude_landing * s.n_landing; sumAltLandN += s.n_landing; }
+      if (s.avg_height_landing != null) { sumAltLandWeighted += s.avg_height_landing * s.n_height_landing; sumAltLandN += s.n_height_landing; }
       if (s.avg_speed_landing != null) { sumSpeedLandWeighted += s.avg_speed_landing * s.n_landing; sumSpeedLandN += s.n_landing; }
-      if (s.avg_altitude_takeoff != null) { sumAltTakeWeighted += s.avg_altitude_takeoff * s.n_takeoff; sumAltTakeN += s.n_takeoff; }
+      if (s.avg_height_takeoff != null) { sumAltTakeWeighted += s.avg_height_takeoff * s.n_height_takeoff; sumAltTakeN += s.n_height_takeoff; }
       if (s.avg_speed_takeoff != null) { sumSpeedTakeWeighted += s.avg_speed_takeoff * s.n_takeoff; sumSpeedTakeN += s.n_takeoff; }
       if (s.max_db != null && (maxDb == null || s.max_db > maxDb)) maxDb = s.max_db;
       if (s.max_vib != null && (maxVib == null || s.max_vib > maxVib)) maxVib = s.max_vib;

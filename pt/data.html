@@ -824,7 +824,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 48px;display:fl
       <span class="ticker-col-head" data-i18n="th_vol">Vol</span>
       <span class="ticker-col-head" data-i18n="th_airline">Compagnie</span>
       <span class="ticker-col-head hide-sm" data-i18n="th_phase">Phase</span>
-      <span class="ticker-col-head right hide-sm" data-i18n="th_alt">Altitude</span>
+      <span class="ticker-col-head right hide-sm" data-i18n="th_alt">Height</span>
       <span class="ticker-col-head right" data-i18n="th_db">dB</span>
       <span class="ticker-col-head right" title="Duration above 70dB SPL" data-i18n="th_expo">Expo≥70dB</span>
       <span class="ticker-col-head right hide-sm" data-i18n="th_vib">Vib</span>
@@ -1372,8 +1372,9 @@ function buildTicker(ticker) {
     const ts = f.timestamp || '';
     const dateStr = ts.length >= 10 ? ts.slice(8,10) + '/' + ts.slice(5,7) : '—';
     const timeStr = ts.length >= 16 ? ts.slice(11,16) : (ts.length >= 19 ? ts.slice(11,16) : '—');
-    const altFt = f.alt_ft ? Math.round(f.alt_ft) : null;
-    const altM  = altFt ? Math.round(altFt * 0.3048) : null;
+    // Hauteur GPS au-dessus de la station (27 déc 2026), plus l'altitude-pression
+    const altM  = f.height_m != null ? Math.round(f.height_m) : null;
+    const altFt = altM != null ? Math.round(altM / 0.3048) : null;
     const expo = (f.expo_s != null) ? f.expo_s.toFixed(1) + 's' : '—';
     return `<div class="ticker-row">
       <span class="ticker-time"><strong>${timeStr}</strong><span class="ticker-time-date">${dateStr}</span></span>
@@ -1381,7 +1382,7 @@ function buildTicker(ticker) {
       <span class="ticker-callsign">${f.callsign || '—'}</span>
       <span class="ticker-airline">${f.airline || '—'}</span>
       <span class="ticker-phase hide-sm">${f.phase || '—'}</span>
-      <span class="ticker-alt hide-sm">${altFt ? '<strong>' + altFt.toLocaleString() + ' ft</strong><span class="ticker-alt-m">' + altM.toLocaleString() + ' m</span>' : '—'}</span>
+      <span class="ticker-alt hide-sm">${altFt != null ? '<strong>' + altFt.toLocaleString() + ' ft</strong><span class="ticker-alt-m">' + altM.toLocaleString() + ' m</span>' : '—'}</span>
       <span class="ticker-db ${dbCls}">${db ? db.toFixed(1) + ' dB' : '—'}</span>
       <span class="ticker-expo">${expo}</span>
       ${(() => {
@@ -2239,7 +2240,7 @@ const T = {
     archive_teaser_desc:'The numbers above already cover the station\'s complete history. The Archive goes further — cross-referenced by aircraft model, airline, night regulation, and air quality, with full photo galleries for each.',
     archive_teaser_link:'→ Explore the full archive',
     th_date:'Date / Time', th_vol:'Flight', th_airline:'Airline', th_phase:'Phase',
-    th_alt:'Altitude', th_db:'Max dB', th_expo:'Expo≥70dB', th_vib:'Vib',
+    th_alt:'Height', th_db:'Max dB', th_expo:'Expo≥70dB', th_vib:'Vib',
     expert_label:'More data', expert_title:'Expert<br><em>mode</em>', expert_why_kicker:'Why two numbers',
     expert_why_copy:'Aircraft noise can be measured two legitimate ways:<br><br>1. <strong style="color:rgba(240,237,232,.8)">Lden</strong> is the EU / Portugal regulatory standard (Environmental Noise Directive 2002/49/CE, RGR Art. 11) — it averages sound energy over day, evening and night periods, weighting evening and night events more heavily, and is compared against a legal limit of 65dB.<br><br>2. <strong style="color:rgba(240,237,232,.8)">Peak + duration</strong> is what Lisbon Finals measures directly — how loud each individual pass gets, and how long it stays above 70dB, repeated roughly <span id="et-flights-count">—</span> times a day.<br><br>Neither is "more correct": Lden is the number regulators use to set limits; peak+duration is closer to what a person actually experiences during a single overflight.',
     expert_lden_kicker:'EU / Portugal — regulatory standard', expert_lf_kicker:'Lisbon Finals metric', expert_lf_name:'Peak + Duration', expert_live_kicker:'Today, still counting', expert_peak_avglbl:'dB — average peak per flight',
@@ -2375,7 +2376,7 @@ const T = {
     archive_teaser_desc:'Os números acima já cobrem o histórico completo da estação. O Arquivo vai mais longe — cruzando modelo de aeronave, companhia aérea, regulamentação nocturna e qualidade do ar, com galerias de fotos completas associadas a cada selecção.',
     archive_teaser_link:'→ Explorar o arquivo completo',
     th_date:'Data / Hora', th_vol:'Voo', th_airline:'Companhia', th_phase:'Fase',
-    th_alt:'Altitude', th_db:'dB Máx', th_expo:'Expo≥70dB', th_vib:'Vib',
+    th_alt:'Altura', th_db:'dB Máx', th_expo:'Expo≥70dB', th_vib:'Vib',
     expert_label:'Mais dados', expert_title:'Modo<br><em>perito</em>', expert_why_kicker:'Porquê dois números',
     expert_why_copy:'O ruído de aeronaves pode ser medido de duas formas legítimas:<br><br>1. O <strong style="color:rgba(240,237,232,.8)">Lden</strong> é a norma regulamentar da UE / Portugal (Directiva do Ruído Ambiente 2002/49/CE, Art.º 11.º do RGR) — faz a média da energia sonora ao longo dos períodos de dia, entardecer e noite, com uma penalização maior para os períodos de entardecer e noite, e é comparado com um limite legal de 65dB.<br><br>2. <strong style="color:rgba(240,237,232,.8)">Pico + duração</strong> é o que a Lisbon Finals mede directamente — quão alto fica cada passagem individual, e durante quanto tempo se mantém acima de 70dB, repetido cerca de <span id="et-flights-count">—</span> vezes por dia.<br><br>Nenhum dos dois é "mais correcto": o Lden é o número que os reguladores usam para definir limites; pico+duração está mais próximo do que uma pessoa realmente sente durante uma única passagem.',
     expert_lden_kicker:'UE / Portugal — norma regulamentar', expert_lf_kicker:'Métrica Lisbon Finals', expert_lf_name:'Pico + Duração', expert_live_kicker:'Hoje, a contar', expert_peak_avglbl:'dB — pico médio por voo',
@@ -2513,7 +2514,7 @@ const T = {
     archive_teaser_desc:'Les chiffres ci-dessus couvrent déjà tout l\'historique de la station. Les archives permettent d’aller plus loin en recoupant modèle d\'avion, compagnie, réglementation nocturne et qualité de l\'air, avec les galeries photo correspondant à chaque sélection.',
     archive_teaser_link:'→ Explorer les archives complètes',
     th_date:'Date / Heure', th_vol:'Vol', th_airline:'Compagnie', th_phase:'Phase',
-    th_alt:'Altitude', th_db:'dB Max', th_expo:'Expo≥70dB', th_vib:'Vib',
+    th_alt:'Hauteur', th_db:'dB Max', th_expo:'Expo≥70dB', th_vib:'Vib',
     expert_label:'Plus de données', expert_title:'Mode<br><em>Expert</em>', expert_why_kicker:'Pourquoi deux chiffres',
     expert_why_copy:'Le bruit aérien peut se mesurer de deux façons légitimes :<br><br>1. Le <strong style="color:rgba(240,237,232,.8)">Lden</strong> est la norme réglementaire UE / Portugal (Directive bruit dans l\'environnement 2002/49/CE, Art. 11 du RGR) — il moyenne l\'énergie sonore sur les périodes jour, soirée et nuit, en pondérant plus fortement les événements de soirée et de nuit, et se compare à une limite légale de 65dB.<br><br>2. Le <strong style="color:rgba(240,237,232,.8)">pic + durée</strong> est ce que Lisbon Finals mesure directement — l\'intensité de chaque passage individuel, et sa durée au-dessus de 70dB, répété environ <span id="et-flights-count">—</span> fois par jour.<br><br>Aucun des deux n\'est "plus juste" : le Lden est le chiffre que les régulateurs utilisent pour fixer des limites ; le pic+durée est plus proche de ce qu\'une personne ressent réellement pendant un seul passage.',
     expert_lden_kicker:'UE / Portugal — norme réglementaire', expert_lf_kicker:'Métrique Lisbon Finals', expert_lf_name:'Pic + Durée', expert_live_kicker:'Aujourd\'hui, en cours', expert_peak_avglbl:'dB — pic moyen par vol',

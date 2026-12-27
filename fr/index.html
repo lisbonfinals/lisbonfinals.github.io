@@ -1340,7 +1340,7 @@ footer {
     <div class="ls-stats">
       <div>
         <div class="ls-stat-val" id="ls-alt">—</div>
-        <div class="ls-stat-lbl">Altitude</div>
+        <div class="ls-stat-lbl">Height</div>
       </div>
       <div>
         <div class="ls-stat-val" style="color:#f87171;" id="ls-db">—</div>
@@ -1643,13 +1643,14 @@ function getPhotoUrl(f, w){
 /* field helpers for latest.json data structure */
 function fNoise(f){ return f.spl_db || f.noise_db || null; }
 function fSpeed(f){ return f.speed_kts || f.ground_speed || null; }
-function fAlt(f)  { return f.altitude_ft || f.altitude || null; }
+/* hauteur GPS au-dessus de la station, en pieds (27 déc 2026) */
+function fAlt(f)  { return f && f.height_m != null ? f.height_m / 0.3048 : null; }
 function updateMobileLiveFlight(ld){
   if(!ld) return;
   set('hml-callsign', ld.callsign || '—');
   set('hml-airline', ld.airline || ld.aircraft_type || 'Station data live');
   set('hml-noise', ld.spl_db ? Math.round(ld.spl_db) : '—');
-  set('hml-alt', ld.altitude_ft ? Math.round(ld.altitude_ft).toLocaleString('en-US') : '—');
+  set('hml-alt', fAlt(ld) ? Math.round(fAlt(ld)).toLocaleString('en-US') : '—');
   if(ld.timestamp){
     var d = new Date(ld.timestamp);
     set('hml-time', d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}));
@@ -1837,7 +1838,7 @@ fetch('https://api.github.com/gists/' + GIST_ID)
             var flag= t.flag || '';
             var al  = t.airline  || '';
             var ac  = t.aircraft || '';
-            var altFt = t.alt_ft ? Math.round(t.alt_ft) : null;
+            var altFt = fAlt(t) ? Math.round(fAlt(t)) : null;
             var alt = altFt ? altFt+' ft<span class="ti-unit">/ '+Math.round(altFt*0.3048)+' m</span>' : '—';
             var spdKt = t.speed_kts ? Math.round(t.speed_kts) : null;
             var spd = spdKt ? spdKt+' kt<span class="ti-unit">/ '+Math.round(spdKt*1.852)+' km/h</span>' : '—';
@@ -1882,7 +1883,7 @@ fetch('https://api.github.com/gists/' + GIST_ID)
         var ld = d.last_detected;
         var lc = el('live-card');
         if(ld && lc){
-          var altStr = ld.altitude_ft ? Math.round(ld.altitude_ft)+' ft / '+Math.round(ld.altitude_ft*0.3048)+' m' : '—';
+          var altStr = fAlt(ld) ? Math.round(fAlt(ld))+' ft / '+Math.round(ld.height_m)+' m' : '—';
           var spdStr = ld.speed_kts   ? Math.round(ld.speed_kts)+' kt / '+Math.round(ld.speed_kts*1.852)+' km/h' : '—';
           var dbStr  = ld.spl_db      ? ld.spl_db.toFixed(1)+' dB' : '—';
           var tsStr  = ld.timestamp   ? (function(){ var d=new Date(ld.timestamp); return d.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' · '+d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}); })() : '';
@@ -1893,7 +1894,7 @@ fetch('https://api.github.com/gists/' + GIST_ID)
               '<div class="hlc-score"><div class="hlc-score-num">'+(ld.aircraft_type||'—')+'</div><div class="hlc-score-lbl">TYPE</div></div>'+
             '</div>'+
             '<div class="hlc-metrics">'+
-              '<div><div class="hlc-m-val">'+altStr+'</div><div class="hlc-m-lbl">Altitude</div></div>'+
+              '<div><div class="hlc-m-val">'+altStr+'</div><div class="hlc-m-lbl">Height</div></div>'+
               '<div><div class="hlc-m-val">'+spdStr+'</div><div class="hlc-m-lbl">Speed</div></div>'+
               '<div><div class="hlc-m-val amber">'+dbStr+'</div><div class="hlc-m-lbl">Noise</div></div>'+
             '</div>';
@@ -1939,7 +1940,7 @@ fetch('https://api.github.com/gists/' + GIST_ID)
       callsign: lf.callsign,
       airline: lf.airline,
       aircraft_type: lf.aircraft_type,
-      altitude_ft: fAlt(lf),
+      height_m: lf.height_m,
       spl_db: fNoise(lf),
       timestamp: lf.timestamp || lf.published_at
     });
@@ -1996,7 +1997,7 @@ fetch('https://api.github.com/gists/' + GIST_ID)
         var gAc=g.aircraft_type||'';
         var gReg=g.registration||'';
         var gFlag=g.airline_flag||'';
-        var gAlt=g.altitude_ft?Math.round(g.altitude_ft)+' ft / '+Math.round(g.altitude_ft*0.3048)+' m':'';
+        var gAlt=fAlt(g)?Math.round(fAlt(g))+' ft / '+Math.round(g.height_m)+' m':'';
         var gSpd=fSpeed(g)?Math.round(fSpeed(g))+' kt / '+Math.round(fSpeed(g)*1.852)+' km/h':'';
         var gDateLine='',gTs='';
         var tsRaw=g.timestamp||g.published_at;
@@ -2198,7 +2199,7 @@ var INDEX_TRANSLATIONS = {
     sec_title: 'Live<em>from the terrace</em>',
     ls_eyebrow: 'Latest shot',
     ls_badge: 'Latest published',
-    ls_alt_lbl: 'Altitude',
+    ls_alt_lbl: 'Height',
     ls_noise_lbl: 'Peak noise',
     ls_speed_lbl: 'Ground speed',
     ls_aircraft_lbl: 'Aircraft type',
@@ -2327,7 +2328,7 @@ var INDEX_TRANSLATIONS = {
     sec_title: 'Em directo<em>da varanda</em>',
     ls_eyebrow: 'Última foto',
     ls_badge: 'Última publicação',
-    ls_alt_lbl: 'Altitude',
+    ls_alt_lbl: 'Altura',
     ls_noise_lbl: 'Pico de ruído',
     ls_speed_lbl: 'Velocidade solo',
     ls_aircraft_lbl: 'Tipo de aeronave',
@@ -2455,7 +2456,7 @@ var INDEX_TRANSLATIONS = {
     sec_title: 'En direct<em>depuis la terrasse</em>',
     ls_eyebrow: 'Dernière photo',
     ls_badge: 'Dernière publication',
-    ls_alt_lbl: 'Altitude',
+    ls_alt_lbl: 'Hauteur',
     ls_noise_lbl: 'Pic sonore',
     ls_speed_lbl: 'Vitesse sol',
     ls_aircraft_lbl: 'Type d\'appareil',

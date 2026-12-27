@@ -255,7 +255,7 @@ input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px;
         <div class="lf-grid">
           <div class="lf-item">
             <div id="lfAlt" class="lf-item-val">—</div>
-            <div class="lf-item-label">Altitude</div>
+            <div class="lf-item-label">Height</div>
           </div>
           <div class="lf-item">
             <div id="lfSpd" class="lf-item-val">—</div>
@@ -478,7 +478,7 @@ async function loadDash() {
       const acType  = lf.aircraft_type || '';
       document.getElementById('lfAirline').textContent = [airline, acType].filter(Boolean).join(' · ') || '—';
       document.getElementById('lfFlag').textContent    = lf.country_flag || lf.flag || '';
-      const altFt = lf.altitude_ft || lf.altitude;
+      const altFt = lf.height_m != null ? Math.round(lf.height_m / 0.3048) : null;
       document.getElementById('lfAlt').textContent = altFt ? Math.round(altFt * 0.3048) + 'm' : '—';
       const spdKt = lf.speed_kt || lf.speed;
       document.getElementById('lfSpd').textContent = spdKt ? Math.round(spdKt * 1.852) + 'km/h' : '—';
@@ -530,7 +530,7 @@ function openPhoto(i) {
   document.getElementById('photoModalImg').src = PI + '/photos/' + p.filename;
   document.getElementById('photoModalCallsign').textContent = (p.callsign || '—') + ' ' + (p.airline_flag || '');
   document.getElementById('photoModalMeta').textContent =
-    [p.airline, p.aircraft_type, p.spl_db ? Math.round(p.spl_db) + ' dB SPL' : '', p.altitude_m ? p.altitude_m + 'm' : ''].filter(Boolean).join(' · ');
+    [p.airline, p.aircraft_type, p.spl_db ? Math.round(p.spl_db) + ' dB SPL' : '', p.height_m != null ? p.height_m + ' m' : ''].filter(Boolean).join(' · ');
   document.getElementById('photoModal').classList.add('open');
 }
 function closePhotoModal() { document.getElementById('photoModal').classList.remove('open'); }
