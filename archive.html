@@ -1646,6 +1646,11 @@ const AV_AIRLINE_HISTORY = [
 ];
 // Historique des corrections « Son » (même format ; refondu le 17 oct 2026 avec les corrections du 29 sept, 1er et 12 oct).
 const AV_MEASURE_HISTORY = [
+  { date:'2026-12-28', kind:'gap', qtyText:'≈ 10 h', unit:{ en:'without radio', pt:'sem rádio', fr:'sans radio' },
+    t:{ en:'Evening of 27 December: no flights recorded after 17:40', pt:'Noite de 27 de Dezembro: nenhum voo registado depois das 17:40', fr:'Soirée du 27 décembre : aucun vol enregistré après 17 h 40' },
+    en:'On 27 December, the USB radio receiver that identifies the aircraft began to disconnect at 17:03, and stopped for good at 17:45. The last flight recorded is <b>BAW510Y</b> at 17:39. We restarted the receiver remotely on 28 December at 03:36. Between the two, aircraft flew over the station but none was recorded, and these flights cannot be recovered. On the eight previous evenings, the station recorded between 62 and 111 flights after 17:40. The 219 flights shown for 27 December are therefore an <b>incomplete day</b>: please do not use it to compare traffic, or daily averages per flight, with other days. The continuous recordings of noise, vibration, particles and weather kept running during the outage. The station now restarts the receiver by itself if it disconnects again, and warns us if that fails.',
+    pt:'A 27 de Dezembro, o receptor de rádio USB que identifica os aviões começou a desligar-se às 17:03 e parou de vez às 17:45. O último voo registado é o <b>BAW510Y</b>, às 17:39. Reiniciámos o receptor à distância a 28 de Dezembro, às 03:36. Entre os dois momentos, passaram aviões por cima da estação mas nenhum foi registado, e estes voos não podem ser recuperados. Nas oito noites anteriores, a estação registou entre 62 e 111 voos depois das 17:40. Os 219 voos apresentados para 27 de Dezembro correspondem, por isso, a um <b>dia incompleto</b>: não deve ser usado para comparar o tráfego, ou as médias diárias por voo, com outros dias. As gravações contínuas do ruído, da vibração, das partículas e da meteorologia continuaram durante a avaria. A estação passa a reiniciar sozinha o receptor se este voltar a desligar-se, e avisa-nos se isso falhar.',
+    fr:'Le 27 décembre, le récepteur radio USB qui identifie les avions a commencé à se déconnecter à 17 h 03, puis s\'est arrêté pour de bon à 17 h 45. Le dernier vol enregistré est <b>BAW510Y</b>, à 17 h 39. Nous avons relancé le récepteur à distance le 28 décembre à 3 h 36. Entre les deux, des avions sont passés au-dessus de la station, mais aucun n\'a été enregistré, et ces vols ne peuvent pas être récupérés. Les huit soirs précédents, la station avait enregistré entre 62 et 111 vols après 17 h 40. Les 219 vols affichés pour le 27 décembre correspondent donc à une <b>journée incomplète</b> : elle ne doit pas servir à comparer le trafic, ou les moyennes journalières par vol, avec d\'autres jours. Les enregistrements continus du bruit, des vibrations, des particules et de la météo ont continué pendant la panne. La station relance désormais le récepteur toute seule s\'il se déconnecte à nouveau, et nous prévient si cela échoue.' },
   { date:'2026-12-27', kind:'fix', qty:41,
     t:{ en:'One aircraft placed 55 m too low in the research files, corrected', pt:'Um avião colocado 55 m demasiado baixo nos ficheiros para investigadores, corrigido', fr:'Un avion placé 55 m trop bas dans les fichiers chercheurs, corrigé' },
     en:'To obtain an altitude above sea level, we subtract 55 m from the GPS altitude sent by the aircraft, because GPS uses a different reference surface. The Boeing 737-700 of <b>Cabo Verde Airlines</b> (hex 096023) already sends its altitude above sea level, so we were subtracting those 55 m by mistake. We noticed it because this aircraft always appeared about 55 m below all the others at the same pressure altitude. Its 41 passes since 15 October are corrected in the research files: the altitude above sea level and the straight-line distance to the microphone, both at the closest point and at the noise peak. For example, <b>TCV606</b> on 26 December passed 106 m from the microphone, not 54 m. The original values are kept. Anyone who used these passes to compare noise and distance should download the files again. Noise levels, positions and horizontal distances do not change.',
@@ -1930,7 +1935,7 @@ function avRelQty(h) {
   return { q, unit };
 }
 function avRelLast(arr) {
-  const h = arr.slice().sort((a, b) => b.date.localeCompare(a.date))[0];
+  const h = arr.filter(x => x.kind !== 'gap').sort((a, b) => b.date.localeCompare(a.date))[0];
   if (!h) return '';
   const { q, unit } = avRelQty(h);
   return avT('av_rel_last', 'Last correction: {d} · {n}').replace('{d}', avRelDate(h.date)).replace('{n}', q + ' ' + unit);
@@ -2759,6 +2764,7 @@ const T = {
     av_aq_k_fill:'Filled in',
     av_aq_k_split:'Split',
     av_aq_k_excl:'Excluded',
+    av_aq_k_gap:'Gap',
     av_rel_eyebrow:'Archive · data reliability · updated {d}',
     av_rel_h:'Can you trust<br><em>these figures?</em>',
     av_rel_lede:'What the station measures well, what it measures badly, and every correction made since day one. The counters come straight from the database of {n} flights.',
@@ -2918,6 +2924,7 @@ const T = {
     av_aq_k_fill:'Completado',
     av_aq_k_split:'Separação',
     av_aq_k_excl:'Excluído',
+    av_aq_k_gap:'Falha',
     av_rel_eyebrow:'Arquivo · fiabilidade dos dados · actualizado a {d}',
     av_rel_h:'Podemos confiar<br><em>nestes números?</em>',
     av_rel_lede:'O que a estação mede bem, o que mede mal, e cada correcção feita desde o primeiro dia. Os contadores vêm directamente da base de dados de {n} voos.',
@@ -3077,6 +3084,7 @@ const T = {
     av_aq_k_fill:'Complété',
     av_aq_k_split:'Séparation',
     av_aq_k_excl:'Exclu',
+    av_aq_k_gap:'Lacune',
     av_rel_eyebrow:'Archive · fiabilité des données · mise à jour le {d}',
     av_rel_h:'Peut-on se fier<br><em>à ces chiffres&nbsp;?</em>',
     av_rel_lede:'Ce que la station mesure bien, ce qu\'elle mesure mal, et chaque correction apportée depuis le premier jour. Les compteurs viennent directement de la base de {n} vols.',
