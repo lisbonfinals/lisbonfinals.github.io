@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:15:11Z",
+ "generated_at": "2026-12-31T06:15:11Z",
  "flights": [
   {
    "file": "flights_2026-05.csv",
@@ -197,11 +197,11 @@
     "start": "2026-12-21",
     "end": "2026-12-31",
     "first_day": "2026-12-21",
-    "last_day": "2026-12-30",
-    "days": 10,
-    "rows": 776677,
-    "bytes": 3714650,
-    "csv_bytes": 22523661,
+    "last_day": "2026-12-31",
+    "days": 11,
+    "rows": 861591,
+    "bytes": 4121501,
+    "csv_bytes": 24986169,
     "in_progress": true
    }
   ],
@@ -343,11 +343,11 @@
     "start": "2026-12-21",
     "end": "2026-12-31",
     "first_day": "2026-12-21",
-    "last_day": "2026-12-30",
-    "days": 10,
-    "rows": 788486,
-    "bytes": 4014039,
-    "csv_bytes": 22947235,
+    "last_day": "2026-12-31",
+    "days": 11,
+    "rows": 873932,
+    "bytes": 4447002,
+    "csv_bytes": 25447468,
     "in_progress": true
    }
   ]
@@ -355,19 +355,19 @@
  "daily": [
   {
    "file": "lden_daily.csv",
-   "rows": 116,
-   "bytes": 15069,
+   "rows": 117,
+   "bytes": 15157,
    "in_progress": true,
    "first_day": "2026-09-05",
-   "last_day": "2026-12-29"
+   "last_day": "2026-12-30"
   },
   {
    "file": "noise_weather_3h.csv",
-   "rows": 904,
-   "bytes": 67109,
+   "rows": 912,
+   "bytes": 67397,
    "in_progress": true,
    "first_day": "2026-09-08",
-   "last_day": "2026-12-29"
+   "last_day": "2026-12-30"
   }
  ],
  "tracks": [
@@ -558,9 +558,9 @@
     "file": "weather_hourly_2026-12.csv",
     "month": "2026-12",
     "first_day": "2026-12-01",
-    "last_day": "2026-12-30",
-    "rows": 703,
-    "bytes": 48645,
+    "last_day": "2026-12-31",
+    "rows": 727,
+    "bytes": 50327,
     "in_progress": true
    }
   ],
@@ -587,9 +587,9 @@
     "file": "weather_5min_2026-12.csv",
     "month": "2026-12",
     "first_day": "2026-12-01",
-    "last_day": "2026-12-30",
-    "rows": 8380,
-    "bytes": 670881,
+    "last_day": "2026-12-31",
+    "rows": 8668,
+    "bytes": 694137,
     "in_progress": true
    }
   ]
@@ -619,11 +619,11 @@
    "file": "pm_2026-12.zip",
    "month": "2026-12",
    "first_day": "2026-12-01",
-   "last_day": "2026-12-30",
-   "rows": 42139,
-   "bytes": 799612,
+   "last_day": "2026-12-31",
+   "rows": 43579,
+   "bytes": 823629,
    "in_progress": true,
-   "csv_bytes": 3469891
+   "csv_bytes": 3585006
   }
  ],
  "station": {
