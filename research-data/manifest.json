@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:15:11Z",
+ "generated_at": "2027-01-01T06:15:11Z",
  "flights": [
   {
    "file": "flights_2026-05.csv",
@@ -53,8 +53,15 @@
   {
    "file": "flights_2026-12.csv",
    "month": "2026-12",
-   "rows": 8335,
-   "bytes": 2175543,
+   "rows": 8472,
+   "bytes": 2211963,
+   "in_progress": false
+  },
+  {
+   "file": "flights_2027-01.csv",
+   "month": "2027-01",
+   "rows": 11,
+   "bytes": 3418,
    "in_progress": true
   }
  ],
@@ -199,9 +206,21 @@
     "first_day": "2026-12-21",
     "last_day": "2026-12-31",
     "days": 11,
-    "rows": 861591,
-    "bytes": 4121501,
-    "csv_bytes": 24986169,
+    "rows": 923728,
+    "bytes": 4423771,
+    "csv_bytes": 26788143,
+    "in_progress": false
+   },
+   {
+    "file": "continuous_spl_2027-01-01_10.zip",
+    "start": "2027-01-01",
+    "end": "2027-01-10",
+    "first_day": "2027-01-01",
+    "last_day": "2027-01-01",
+    "days": 1,
+    "rows": 22199,
+    "bytes": 103576,
+    "csv_bytes": 643793,
     "in_progress": true
    }
   ],
@@ -345,9 +364,21 @@
     "first_day": "2026-12-21",
     "last_day": "2026-12-31",
     "days": 11,
-    "rows": 873932,
-    "bytes": 4447002,
-    "csv_bytes": 25447468,
+    "rows": 936710,
+    "bytes": 4765948,
+    "csv_bytes": 27273543,
+    "in_progress": false
+   },
+   {
+    "file": "continuous_vibration_2027-01-01_10.zip",
+    "start": "2027-01-01",
+    "end": "2027-01-10",
+    "first_day": "2027-01-01",
+    "last_day": "2027-01-01",
+    "days": 1,
+    "rows": 22514,
+    "bytes": 115843,
+    "csv_bytes": 653320,
     "in_progress": true
    }
   ]
@@ -355,19 +386,19 @@
  "daily": [
   {
    "file": "lden_daily.csv",
-   "rows": 117,
-   "bytes": 15157,
+   "rows": 118,
+   "bytes": 15285,
    "in_progress": true,
    "first_day": "2026-09-05",
-   "last_day": "2026-12-30"
+   "last_day": "2026-12-31"
   },
   {
    "file": "noise_weather_3h.csv",
-   "rows": 912,
-   "bytes": 67397,
+   "rows": 920,
+   "bytes": 67847,
    "in_progress": true,
    "first_day": "2026-09-08",
-   "last_day": "2026-12-30"
+   "last_day": "2026-12-31"
   }
  ],
  "tracks": [
@@ -480,12 +511,25 @@
    "start": "2026-12-21",
    "end": "2026-12-31",
    "first_day": "2026-12-21",
-   "last_day": "2026-12-29",
-   "days": 9,
-   "passes": 2380,
-   "rows": 26309,
-   "bytes": 367238,
-   "csv_bytes": 2594724,
+   "last_day": "2026-12-31",
+   "days": 10,
+   "passes": 2517,
+   "rows": 29040,
+   "bytes": 405152,
+   "csv_bytes": 2864440,
+   "in_progress": false
+  },
+  {
+   "file": "tracks_2027-01-01_10.zip",
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "first_day": "2027-01-01",
+   "last_day": "2027-01-01",
+   "days": 1,
+   "passes": 11,
+   "rows": 267,
+   "bytes": 4967,
+   "csv_bytes": 26593,
    "in_progress": true
   }
  ],
@@ -559,8 +603,17 @@
     "month": "2026-12",
     "first_day": "2026-12-01",
     "last_day": "2026-12-31",
-    "rows": 727,
-    "bytes": 50327,
+    "rows": 744,
+    "bytes": 51520,
+    "in_progress": false
+   },
+   {
+    "file": "weather_hourly_2027-01.csv",
+    "month": "2027-01",
+    "first_day": "2027-01-01",
+    "last_day": "2027-01-01",
+    "rows": 7,
+    "bytes": 633,
     "in_progress": true
    }
   ],
@@ -588,8 +641,17 @@
     "month": "2026-12",
     "first_day": "2026-12-01",
     "last_day": "2026-12-31",
-    "rows": 8668,
-    "bytes": 694137,
+    "rows": 8880,
+    "bytes": 711331,
+    "in_progress": false
+   },
+   {
+    "file": "weather_5min_2027-01.csv",
+    "month": "2027-01",
+    "first_day": "2027-01-01",
+    "last_day": "2027-01-01",
+    "rows": 76,
+    "bytes": 6243,
     "in_progress": true
    }
   ]
@@ -620,10 +682,20 @@
    "month": "2026-12",
    "first_day": "2026-12-01",
    "last_day": "2026-12-31",
-   "rows": 43579,
-   "bytes": 823629,
+   "rows": 44640,
+   "bytes": 839085,
+   "in_progress": false,
+   "csv_bytes": 3667998
+  },
+  {
+   "file": "pm_2027-01.zip",
+   "month": "2027-01",
+   "first_day": "2027-01-01",
+   "last_day": "2027-01-01",
+   "rows": 379,
+   "bytes": 10991,
    "in_progress": true,
-   "csv_bytes": 3585006
+   "csv_bytes": 34337
   }
  ],
  "station": {
